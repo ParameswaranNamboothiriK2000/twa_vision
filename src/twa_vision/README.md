@@ -7,6 +7,12 @@ back-projected into 3-D using the camera intrinsics, transformed into the robot
 base frame, and published as a goal. A MoveIt 2 controller plans and executes
 the motion.
 
+## Screenshots
+
+| Live detection + debug overlay | RViz — Panda arm following target |
+|---|---|
+| ![Live detection](../../docs/WK_1.png) | ![RViz motion](../../docs/WK_2.png) |
+
 ---
 
 ## Problem statement
