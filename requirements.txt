@@ -1,0 +1,28 @@
+# TWA Vision-to-Motion — Python dependencies (pip)
+#
+# Versions below match the development machine (Ubuntu 24.04, Python 3.12,
+# CUDA 13, NVIDIA RTX 5060). Adjust the torch line for your CUDA version.
+#
+# pyorbbecsdk is NOT on PyPI — install separately from the Orbbec SDK release
+# wheel that matches your Python version, e.g.:
+#   pip install pyorbbecsdk-2.0.18-cp312-cp312-linux_x86_64.whl
+
+# --- Core ML / vision ---
+ultralytics==8.4.41
+opencv-python==4.10.0.84
+numpy==1.26.4
+
+# --- PyTorch (CUDA 13 build) ---
+# If you do NOT have CUDA 13, replace with the CPU or cu121/cu124 wheels from
+# https://pytorch.org/get-started/locally/
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.11.0+cu130
+
+# --- Qt binding needed by OpenCV imshow on Linux ---
+PyQt5==5.15.11
+
+# --- Utility ---
+pyyaml>=6.0
+
+# --- Not on PyPI; install manually from Orbbec SDK release ---
+# pyorbbecsdk==2.0.18

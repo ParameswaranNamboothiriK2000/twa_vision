@@ -1,0 +1,35 @@
+# colcon build artifacts
+build/
+install/
+log/
+Log/
+
+# ROS 2 runtime logs
+.ros/
+
+# YOLO / model files (auto-downloaded at runtime)
+*.pt
+*.onnx
+*.engine
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Environments
+.env
+.venv/
+venv/
+
+# Claude Code memory / session files
+.claude/
