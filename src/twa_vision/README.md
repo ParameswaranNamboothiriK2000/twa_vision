@@ -318,16 +318,12 @@ Edit `--x / --y / --z / --roll / --pitch / --yaw` to match your real mount.
 - **Demo-only TF**: static camera mount values in the launch file are
   placeholders. Re-measure and/or replace with a proper calibration for real
   deployment.
-- **Fallback transform** in `_fallback_transform()` is hard-coded for top-down
-  mounting — delete once a real TF is in place.
 - **Depth scale**: Orbbec SDK reports millimetres; we divide by 1000 inside
   `_depth_at()`. Re-verify for other Orbbec models.
 - **Simulation only**: MoveIt `mock_components/GenericSystem` is used; wiring
   up a real Franka controller is out of scope here.
 - **Single-object** — only the highest-confidence detection of the target
   class is used per frame.
-- Duplicate logging warnings from MoveIt (`Publisher already registered for
-  node name: 'moveit_controller'`) are harmless noise.
 
 ---
 
@@ -339,11 +335,9 @@ Edit `--x / --y / --z / --roll / --pitch / --yaw` to match your real mount.
 - [ ] Drive a real Panda (or UR / xArm) by swapping the MoveIt config.
 - [ ] Multi-object tracking with class filtering and target selection
       (closest / largest / most-confident).
-- [ ] Grasp orientation from object principal axes rather than a hard-coded
-      top-down RPY.
 - [ ] Custom-trained YOLO weights for domain-specific objects (e.g. industrial
       tools, SKUs).
-- [ ] Dockerfile / devcontainer for reproducibility.
+
 
 ---
 
